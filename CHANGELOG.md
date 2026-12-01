@@ -1,3 +1,10 @@
+## [1.1.9](https://github.com/ionic-team/cordova-outsystems-file/compare/1.1.8...1.1.9) (2026-12-01)
+
+
+### Bug Fixes
+
+* **android:** bump ionfilesystem-android to 2.0.0 ([#31](https://github.com/ionic-team/cordova-outsystems-file/issues/31)) ([f5a1da0](https://github.com/ionic-team/cordova-outsystems-file/commit/f5a1da04630293f93f43993ff96c664a5395a210))
+
 ## [1.1.8](https://github.com/ionic-team/cordova-outsystems-file/compare/1.1.7...1.1.8) (2026-11-03)
 
 
